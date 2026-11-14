@@ -2,6 +2,8 @@
 
 `@vercel/functions` 3.11.3 wraps a `pg` pool's `connect` in `attachDatabasePool`. The wrapper calls `captureRequest()` on every checkout, and that computes `getDeadline()?.getTime() ?? Date.now() + fallbackDuration`. With Next.js Cache Components, a database read during a prerender then fails with "Next.js encountered the unstable value `Date.now()` while prerendering", although the app never reads the clock. 3.11.2 doesn't wrap `connect`, and the same app builds.
 
+Reported in https://github.com/vercel/vercel/issues/17830.
+
 ## Reproduction
 
 ```sh
