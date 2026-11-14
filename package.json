@@ -1,0 +1,15 @@
+{
+  "name": "vercel-functions-attach-pool-date-now",
+  "private": true,
+  "scripts": {
+    "build": "next build",
+    "build:3.11.2": "npm install --no-save @vercel/functions@3.11.2 && next build"
+  },
+  "dependencies": {
+    "@vercel/functions": "3.11.3",
+    "next": "16.4.6",
+    "pg": "8.23.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  }
+}
